@@ -34,8 +34,6 @@
 
 ## 🛠️ Tech Stack & Herramientas
 
-<p>Una colección dinámica de las tecnologías con las que trabajo diariamente.</p>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,docker,kubernetes,linux,git,github,githubactions,vscode&theme=dark" alt="Mi Tech Stack Dinámico" />
 </p>
@@ -52,17 +50,17 @@
 
 <div align="center">
 
-## 💻 Proyectos Destacados (Explora el Código)
+## 💻 Proyectos Destacados
 
 <table align="center" border="0" cellpadding="10">
   <tr>
     <td align="center">
-      <a href="https://github.com/Pan-di-tas/fotoideas-app">
-        <img src="https://img.shields.io/badge/Visual_Project-fotoideas--app-36BCF7?style=for-the-badge&logo=codestream&logoColor=white" alt="Proyecto fotoideas-app" width="300"/>
+      <a href="https://github.com/Gadiel-Sosa/fotoideas-app" target="_blank">
+        <img src="https://img.shields.io/badge/Co--Dev_Project-fotoideas--app-36BCF7?style=for-the-badge&logo=codestream&logoColor=white" alt="Proyecto fotoideas-app" width="300"/>
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/Pan-di-tas/Animated-Login-Screen">
+      <a href="https://github.com/Pan-di-tas/Animated-Login-Screen" target="_blank">
         <img src="https://img.shields.io/badge/Animated_Login-Animated--Login--Screen-DA3737?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Proyecto Animated-Login-Screen" width="300"/>
       </a>
     </td>
@@ -72,7 +70,3 @@
 </div>
 
 ---
-
-<div align="center">
-  <p>Construido con <img src="https://img.shields.io/badge/❤️_Código_Limpio-DA3737?style=flat" alt="Código Limpio"/> por Abdiel</p>
-</div>
