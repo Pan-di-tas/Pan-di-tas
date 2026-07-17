@@ -60,12 +60,11 @@
 <p>Aquí presento una selección de mis trabajos más significativos. Haz clic para explorar los repositorios.</p>
 
 <p align="center">
-  <!-- Reemplaza REPO-DESTACADO-1 y REPO-DESTACADO-2 con tus nombres reales de repositorio -->
   <a href="https://github.com/Pan-di-tas/fotoideas-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU-USUARIO&repo=REPO-DESTACADO-1&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto 1" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=fotoideas-app&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto fotoideas-app" />
   </a>
   <a href="https://github.com/Pan-di-tas/Animated-Login-Screen">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TU-USUARIO&repo=REPO-DESTACADO-2&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto 2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=Animated-Login-Screen&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto Animated-Login-Screen" />
   </a>
 </p>
 
@@ -74,5 +73,5 @@
 ---
 
 <div align="center">
-  <p>Construido con <img src="https://img.shields.io/badge/❤️_Código_Limpio-DA3737?style=flat" alt="Código Limpio"/> por <TU-NOMBRE></p>
+  <p>Construido con <img src="https://img.shields.io/badge/❤️_Código_Limpio-DA3737?style=flat" alt="Código Limpio"/> por Abdiel</p>
 </div>
