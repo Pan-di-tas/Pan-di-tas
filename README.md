@@ -59,14 +59,20 @@
 
 <p>Aquí presento una selección de mis trabajos más significativos. Haz clic para explorar los repositorios.</p>
 
-<p align="center">
-  <a href="https://github.com/Pan-di-tas/fotoideas-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=fotoideas-app&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto fotoideas-app" />
-  </a>
-  <a href="https://github.com/Pan-di-tas/Animated-Login-Screen">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=Animated-Login-Screen&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto Animated-Login-Screen" />
-  </a>
-</p>
+<table align="center" border="0">
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Pan-di-tas/fotoideas-app">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=fotoideas-app&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto fotoideas-app" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/Pan-di-tas/Animated-Login-Screen">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=Animated-Login-Screen&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto Animated-Login-Screen" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
