@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hola me llamo Abdiel 👋
+# Hola, soy Abdiel 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Desarrollador+de+Software+%26+Backend;Apasionado+por+el+Código+Limpio+%26+Arquitectura)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Desarrollador+de+Software+&amp;+Backend;Apasionado+por+el+Código+Limpio;Arquitectura+de+Software;Foco+en+Escalabilidad)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdiel-antonio-maga%C3%B1a-ayala-6a558335a/" target="_blank">
@@ -32,21 +32,18 @@
 
 <div align="center">
 
-## 🛠️ Mi Stack Tecnológico & Herramientas
+## 🛠️ Tech Stack & Herramientas
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<p>Una colección dinámica de las tecnologías con las que trabajo diariamente.</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,docker,kubernetes,linux,git,github,githubactions,vscode&theme=dark" alt="Mi Tech Stack Dinámico" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
 </div>
@@ -55,20 +52,18 @@
 
 <div align="center">
 
-## 💻 Proyectos Destacados
+## 💻 Proyectos Destacados (Explora el Código)
 
-<p>Aquí presento una selección de mis trabajos más significativos. Haz clic para explorar los repositorios.</p>
-
-<table align="center" border="0">
+<table align="center" border="0" cellpadding="10">
   <tr>
     <td align="center">
       <a href="https://github.com/Pan-di-tas/fotoideas-app">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=fotoideas-app&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto fotoideas-app" />
+        <img src="https://img.shields.io/badge/Visual_Project-fotoideas--app-36BCF7?style=for-the-badge&logo=codestream&logoColor=white" alt="Proyecto fotoideas-app" width="300"/>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/Pan-di-tas/Animated-Login-Screen">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pan-di-tas&repo=Animated-Login-Screen&theme=tokyonight&bg_color=0D1117&hide_border=true" alt="Proyecto Animated-Login-Screen" />
+        <img src="https://img.shields.io/badge/Animated_Login-Animated--Login--Screen-DA3737?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Proyecto Animated-Login-Screen" width="300"/>
       </a>
     </td>
   </tr>
