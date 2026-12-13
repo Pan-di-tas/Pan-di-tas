@@ -35,7 +35,7 @@
 ## Tech Stack & Herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,php,postgres,mysql,docker,linux,git,github,githubactions,vscode&theme=dark" alt="Mi Tech Stack Dinámico" />
+  <img src="https://skillicons.dev/icons?i=py,js,php,postgres,mysql,docker,linux,git,github,githubactions,vscode&theme=dark" alt="Mi Tech Stack Dinámico" />
 </p>
 
 <p>
